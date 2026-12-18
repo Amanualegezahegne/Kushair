@@ -1,0 +1,473 @@
+.content-page {
+  min-height: 60vh;
+  padding-bottom: 64px;
+  background: #f7f9fc;
+}
+
+.content-container {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.page-hero {
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(0, 43, 97, 0.82), rgba(0, 77, 146, 0.58)),
+    url('../assets/Kush Air at Juba Sunset.png') center 54% / cover no-repeat;
+}
+
+.page-hero .container {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.page-eyebrow,
+.section-eyebrow {
+  margin: 0 0 10px;
+  color: #f2b900;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.page-hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2.4rem, 5vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.page-hero p:last-child {
+  max-width: 600px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1.05rem;
+}
+
+.about-intro {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 64px;
+  align-items: start;
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+
+.about-intro h2,
+.contact-details h2,
+.about-cta h2 {
+  margin: 0;
+  color: #15375e;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  line-height: 1.2;
+}
+
+.about-copy {
+  color: #5a6675;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.about-copy p + p {
+  margin-top: 16px;
+}
+
+.values-section {
+  padding: 64px 0 72px;
+  background: #fff;
+}
+
+.section-heading {
+  max-width: 600px;
+  margin-bottom: 32px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  color: #15375e;
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+}
+
+.section-heading .section-eyebrow,
+.about-cta .section-eyebrow,
+.contact-details .section-eyebrow,
+.booking-help-card .section-eyebrow {
+  color: #0871d4;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.value-card {
+  min-height: 205px;
+  padding: 26px;
+  border: 1px solid #e4eaf1;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(20, 54, 91, 0.05);
+}
+
+.value-number {
+  color: #0871d4;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.value-card h3 {
+  margin: 16px 0 8px;
+  color: #15375e;
+  font-size: 1.15rem;
+}
+
+.value-card p {
+  margin: 0;
+  color: #687485;
+  line-height: 1.65;
+}
+
+.about-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+  padding-top: 56px;
+}
+
+.page-primary-button,
+.page-secondary-button {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 6px;
+  background: #0871d4;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.page-primary-button:hover {
+  transform: translateY(-2px);
+  background: #055cae;
+  color: #fff;
+}
+
+.page-secondary-button {
+  border: 1px solid #cbd7e5;
+  background: #fff;
+  color: #17416e;
+}
+
+.page-secondary-button:hover {
+  border-color: #0871d4;
+  color: #0871d4;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 64px;
+  align-items: start;
+  padding-top: 64px;
+}
+
+.contact-intro {
+  margin: 12px 0 28px;
+  color: #687485;
+  line-height: 1.7;
+}
+
+.contact-detail-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 14px;
+  padding: 16px;
+  border: 1px solid #e3eaf2;
+  border-radius: 10px;
+  background: #fff;
+  color: #15375e;
+  text-decoration: none;
+}
+
+.contact-detail-card:hover {
+  border-color: #b7d6f4;
+  color: #15375e;
+}
+
+.contact-detail-icon {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  place-items: center;
+  border-radius: 50%;
+  background: #eaf4ff;
+  color: #0871d4;
+}
+
+.contact-detail-icon svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.contact-detail-card small,
+.contact-detail-card strong {
+  display: block;
+}
+
+.contact-detail-card small {
+  margin-bottom: 3px;
+  color: #758194;
+  font-size: 0.78rem;
+}
+
+.contact-detail-card strong {
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+
+.contact-form {
+  display: grid;
+  gap: 17px;
+  padding: 30px;
+  border: 1px solid #e3eaf2;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(20, 54, 91, 0.07);
+}
+
+.contact-form h2 {
+  margin: 0;
+  color: #15375e;
+  font-size: 1.5rem;
+}
+
+.contact-form > p {
+  margin: -10px 0 2px;
+  color: #758194;
+  font-size: 0.9rem;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 7px;
+  color: #34445a;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.contact-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #d6dee8;
+  border-radius: 6px;
+  background: #fff;
+  color: #23364e;
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #0871d4;
+  outline: 3px solid rgba(8, 113, 212, 0.12);
+}
+
+.contact-form .page-primary-button {
+  justify-self: start;
+}
+
+.booking-help {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 22px;
+  align-items: stretch;
+  padding-top: 64px;
+}
+
+.booking-help-card,
+.booking-side-note {
+  padding: 34px;
+  border: 1px solid #e3eaf2;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(20, 54, 91, 0.06);
+}
+
+.booking-help-card {
+  text-align: center;
+}
+
+.booking-illustration {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 20px;
+  place-items: center;
+  border-radius: 50%;
+  background: #eaf4ff;
+  color: #0871d4;
+}
+
+.booking-illustration svg {
+  width: 42px;
+  height: 42px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.booking-help-card h2 {
+  margin: 0;
+  color: #15375e;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.booking-message {
+  max-width: 620px;
+  margin: 14px auto 10px;
+  color: #687485;
+  line-height: 1.7;
+}
+
+.booking-note {
+  margin: 0;
+  color: #758194;
+  font-size: 0.88rem;
+}
+
+.booking-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.booking-side-note {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #eef6ff;
+  box-shadow: none;
+}
+
+.booking-side-note h3 {
+  margin: 0 0 8px;
+  color: #15375e;
+  font-size: 1.25rem;
+}
+
+.booking-side-note p {
+  margin: 0 0 18px;
+  color: #687485;
+  line-height: 1.6;
+}
+
+.booking-side-note a {
+  color: #0871d4;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .content-page {
+    padding-bottom: 44px;
+  }
+
+  .page-hero {
+    min-height: 220px;
+  }
+
+  .about-intro,
+  .contact-layout,
+  .booking-help {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-top: 44px;
+  }
+
+  .about-intro {
+    padding-bottom: 44px;
+  }
+
+  .values-section {
+    padding: 44px 0;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .value-card {
+    min-height: auto;
+  }
+
+  .about-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-top: 40px;
+  }
+
+  .contact-form {
+    padding: 22px;
+  }
+
+  .booking-side-note {
+    min-height: 180px;
+  }
+}
+
+@media (max-width: 520px) {
+  .content-container {
+    width: min(100% - 28px, 1120px);
+  }
+
+  .contact-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-help-card,
+  .booking-side-note {
+    padding: 24px 18px;
+  }
+
+  .booking-actions {
+    flex-direction: column;
+  }
+
+  .booking-actions a {
+    width: 100%;
+  }
+}

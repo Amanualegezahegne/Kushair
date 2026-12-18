@@ -6,17 +6,39 @@
 
 /* Hero Section */
 .hero-section {
-  background: linear-gradient(135deg, rgba(0, 61, 130, 0.65) 0%, rgba(0, 102, 204, 0.65) 100%),
-              url('/src/assets/hero-bg.svg') center/cover;
-  background-attachment: fixed;
-  color: white;
-  padding: 120px 20px 100px 20px;
+  background: linear-gradient(90deg, rgba(0, 61, 130, 0.42) 0%, rgba(0, 61, 130, 0.28) 55%, rgba(0, 61, 130, 0.16) 100%),
+              url('../assets/Kush Air at Juba Sunset.png') center/cover no-repeat;
+  color: #fff;
+  padding: 0;
   text-align: left;
   position: relative;
   overflow: hidden;
-  min-height: 70vh;
+  min-height: 520px;
+  height: clamp(520px, 68vh, 620px);
   display: flex;
   align-items: center;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 14px;
+}
+
+.hero-text {
+  max-width: 500px;
+  margin-left: 0;
+  text-align: left;
+}
+
+.hero-text .tagline,
+.hero-text h1,
+.hero-text .description,
+.hero-text .hero-btn {
+  text-align: left;
 }
 
 .hero-section::before {
@@ -48,54 +70,67 @@
   50% { transform: translateY(20px); }
 }
 
-.hero-content {
-  position: relative;
-  z-index: 2;
-  max-width: 600px;
-}
-
 .hero-content .tagline {
-  font-size: 1rem;
-  margin: 0 0 20px 0;
+  font-size: 0.95rem;
+  margin: 0 0 22px;
   opacity: 0.95;
-  letter-spacing: 1px;
-  font-weight: 500;
+  letter-spacing: 0.3px;
+  font-weight: 700;
   color: #fff;
 }
 
+.hero-content .tagline::after {
+  content: none;
+}
+
 .hero-content h1 {
-  font-size: 4rem;
-  margin: 0 0 25px 0;
+  font-size: clamp(3.4rem, 5vw, 3.8rem);
+  margin: 0 0 22px;
   font-weight: 800;
-  letter-spacing: 1px;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-  line-height: 1.2;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  line-height: 1.12;
+}
+
+.blue-text {
+  color: #fff;
+  text-shadow: inherit;
+}
+
+.yellow-text {
+  color: #fff;
+  text-shadow: inherit;
 }
 
 .hero-content .description {
-  font-size: 1.1rem;
-  margin: 20px 0 30px 0;
+  font-size: 0.95rem;
+  margin: 0 0 26px;
   opacity: 0.95;
-  line-height: 1.7;
+  line-height: 1.75;
+  max-width: 500px;
+  color: #fff;
 }
 
 .hero-btn {
-  padding: 14px 32px;
-  background: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
-  color: white;
+  padding: 13px 28px;
+  background: #0871d4;
+  color: #fff;
   border: none;
-  border-radius: 8px;
-  font-size: 1rem;
+  border-radius: 7px;
+  font-size: 0.95rem;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 15px rgba(0, 61, 130, 0.3);
+  box-shadow: 0 5px 14px rgba(0, 35, 75, 0.25);
   display: inline-block;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 .hero-btn:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 25px rgba(0, 61, 130, 0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 35, 75, 0.32);
+  background: #005eb8;
 }
 
 .hero-btn:active {
@@ -104,18 +139,34 @@
 
 /* Features Banner - Below Hero */
 .features-banner {
-  background: white;
-  padding: 50px 20px;
-  border-top: 1px solid #e9ecef;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  background: #fff;
+  padding: 24px 20px;
+  border-top: none;
+  box-shadow: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.features-banner::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 300px;
+  height: 120px;
+  background: linear-gradient(135deg, #003d82 0%, #0066cc 50%, #ffcc00 100%);
+  clip-path: path('M0 120 Q75 60 150 90 T300 70 L300 120 Z');
+  opacity: 0.08;
 }
 
 .features-banner-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0;
   max-width: 1200px;
   margin: 0 auto;
+  position: relative;
 }
 
 .banner-feature {
@@ -124,17 +175,50 @@
   align-items: center;
   text-align: center;
   gap: 15px;
+  flex: 1;
+  padding: 0 20px;
+  position: relative;
+}
+
+.banner-feature:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 60px;
+  background: linear-gradient(to bottom, transparent, #003d82, transparent);
 }
 
 .banner-icon {
-  font-size: 3rem;
-  line-height: 1;
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  color: #0671d4;
+}
+
+.banner-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.banner-icon .plane-icon {
+  fill: currentColor;
+  stroke: none;
 }
 
 .banner-feature h4 {
   color: #003d82;
   margin: 0;
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   font-weight: 700;
   line-height: 1.4;
 }
@@ -430,6 +514,14 @@
     min-height: auto;
   }
 
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
   .search-fields {
     grid-template-columns: 1fr;
   }
@@ -454,8 +546,12 @@
   }
 
   .features-banner-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .banner-feature:not(:last-child)::after {
+    display: none;
   }
 
   .hero-content .description {
@@ -463,7 +559,7 @@
   }
 
   .hero-btn {
-    width: 100%;
-    text-align: center;
+    width: fit-content;
+    text-align: left;
   }
 }

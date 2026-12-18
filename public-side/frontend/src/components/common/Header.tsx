@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, NavLink } from 'react-router-dom'
+import kushAirLogo from '../../assets/KUSH-AIR-LOGO.png'
 import '../../styles/header.css'
 
 const Header: React.FC = () => {
@@ -8,17 +9,17 @@ const Header: React.FC = () => {
   return (
     <header className="header">
       <div className="header-top">
-        <div className="container">
+        <div className="container header-top-content">
           <div className="contact-info">
-            <span>📧 info@kushair.com</span>
-            <span>📍 Amin Mohamed Building, Opposite KCB, Juba Town</span>
-            <span>📞 +211 912 301 004</span>
+            <a href="mailto:info@kushair.com"><span aria-hidden="true">✉</span> info@kushair.com</a>
+            <span><span aria-hidden="true">📍</span> Amin Mohamed Building, Opposite KCB, Juba Town</span>
+            <a href="tel:+211912301004"><span aria-hidden="true">☎</span> +211 912 301 004</a>
           </div>
-          <div className="social-links">
-            <a href="#facebook" target="_blank" rel="noopener noreferrer" title="Facebook">f</a>
-            <a href="#twitter" target="_blank" rel="noopener noreferrer" title="Twitter">𝕏</a>
-            <a href="#linkedin" target="_blank" rel="noopener noreferrer" title="LinkedIn">in</a>
-            <a href="#youtube" target="_blank" rel="noopener noreferrer" title="YouTube">▶</a>
+          <div className="header-social-links" aria-label="Social media">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a>
           </div>
         </div>
       </div>
@@ -26,32 +27,26 @@ const Header: React.FC = () => {
       <nav className="navbar">
         <div className="container navbar-content">
           <Link to="/" className="logo">
-            <svg className="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="50" cy="50" r="45" fill="none" stroke="#003d82" strokeWidth="2"/>
-              <path d="M 30 55 L 50 25 L 70 55 M 50 25 L 50 65" stroke="#003d82" strokeWidth="1.5" fill="none"/>
-              <circle cx="50" cy="70" r="2" fill="#003d82"/>
-            </svg>
-            <div className="logo-text">
-              <h1>KUSH AIR</h1>
-              <p>كوش إير</p>
-            </div>
+            <img src={kushAirLogo} alt="Kush Air" className="logo-image" />
           </Link>
 
           <button 
             className="menu-toggle"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
+            aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={isMenuOpen}
           >
             ☰
           </button>
 
           <ul className={`nav-links ${isMenuOpen ? 'active' : ''}`}>
-            <li><Link to="/">Home</Link></li>
-            <li><Link to="/flights">Search Flights</Link></li>
-            <li><Link to="/my-bookings">My Bookings</Link></li>
-            <li><Link to="/about">About Us</Link></li>
-            <li><Link to="/contact">Contact</Link></li>
-            <li><Link to="/login" className="btn-primary">Login</Link></li>
-            <li><Link to="/register" className="btn-secondary">Register</Link></li>
+            <li><NavLink to="/" end onClick={() => setIsMenuOpen(false)}>Home</NavLink></li>
+            <li><NavLink to="/flights" onClick={() => setIsMenuOpen(false)}>Search Flights</NavLink></li>
+            <li><NavLink to="/my-bookings" onClick={() => setIsMenuOpen(false)}>My Bookings</NavLink></li>
+            <li><NavLink to="/about" onClick={() => setIsMenuOpen(false)}>About Us</NavLink></li>
+            <li><NavLink to="/contact" onClick={() => setIsMenuOpen(false)}>Contact</NavLink></li>
+            <li><NavLink to="/login" className="nav-button login-button" onClick={() => setIsMenuOpen(false)}>Login</NavLink></li>
+            <li><NavLink to="/register" className="nav-button register-button" onClick={() => setIsMenuOpen(false)}>Register</NavLink></li>
           </ul>
         </div>
       </nav>

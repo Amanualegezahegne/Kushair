@@ -58,12 +58,17 @@ const HomePage: React.FC = () => {
       {/* Hero Section */}
       <div className="hero-section">
         <div className="hero-content">
-          <p className="tagline">Welcome to Kush Air</p>
-          <h1>Fly Higher,<br />Go Further</h1>
-          <p className="description">Your trusted airline in South Sudan, connecting people and places with safety, comfort and care.</p>
-          <button className="hero-btn" onClick={() => navigate('/flights')}>
-            ✈️ Book Your Flight →
-          </button>
+          <div className="hero-text">
+            <p className="tagline">Welcome to Kush Air</p>
+            <h1>
+              <span className="blue-text">Fly Higher,</span><br />
+              <span className="yellow-text">Go Further</span>
+            </h1>
+            <p className="description">Your trusted airline in South Sudan, connecting people and places with safety, comfort and care.</p>
+            <button className="hero-btn" onClick={() => navigate('/flights')}>
+              ✈️ Book Your Flight →
+            </button>
+          </div>
         </div>
       </div>
 
@@ -71,19 +76,38 @@ const HomePage: React.FC = () => {
       <section className="features-banner">
         <div className="features-banner-grid">
           <div className="banner-feature">
-            <div className="banner-icon">🛡️</div>
+            <div className="banner-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <path d="M24 4 39 10v12c0 10-6.3 17.4-15 22C15.3 39.4 9 32 9 22V10L24 4Z" />
+                <path d="m17 24 5 5 10-11" />
+              </svg>
+            </div>
             <h4>Safe & Reliable<br />Travel</h4>
           </div>
           <div className="banner-feature">
-            <div className="banner-icon">✈️</div>
+            <div className="banner-icon">
+              <svg className="plane-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <path d="m42 5-13 13-2-9-4-4-3 16-12 5-3 4 14-1-2 13 4-4 5-12 14-4 3-4-11 2L42 5Z" />
+              </svg>
+            </div>
             <h4>Modern & Comfortable<br />Fleet</h4>
           </div>
           <div className="banner-feature">
-            <div className="banner-icon">🌍</div>
+            <div className="banner-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <circle cx="24" cy="24" r="19" />
+                <path d="M5 24h38M24 5c5.2 5.2 8 11.6 8 19s-2.8 13.8-8 19c-5.2-5.2-8-11.6-8-19s2.8-13.8 8-19ZM9 14h30M9 34h30" />
+              </svg>
+            </div>
             <h4>Wide Network<br />Across South Sudan</h4>
           </div>
           <div className="banner-feature">
-            <div className="banner-icon">🎧</div>
+            <div className="banner-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <path d="M6 25v-2a18 18 0 0 1 36 0v2M6 24h5v13H9a3 3 0 0 1-3-3v-7ZM42 24h-5v13h2a3 3 0 0 0 3-3v-7ZM37 37c0 4-4 6-10 6" />
+                <path d="M24 43h3" />
+              </svg>
+            </div>
             <h4>Dedicated<br />Customer Support</h4>
           </div>
         </div>
